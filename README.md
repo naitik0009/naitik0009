@@ -5,7 +5,7 @@
 <table>
   <tr>
     <td align="center"><a href="https://www.zebra.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/zebratechnologies/ffffff"><img src="https://cdn.simpleicons.org/zebratechnologies/000000" width="56" height="56" alt="Zebra Technologies"></picture></a></td>
-    <td><strong>SDET · Zebra Technologies</strong> · Current<br>UI &amp; REST API test automation with Playwright, Python, Java, TypeScript and JavaScript · Jenkins CI</td>
+    <td><strong>SDET · Zebra Technologies</strong> · Internship · Current<br>UI &amp; REST API test automation with Playwright, Python, Java, TypeScript and JavaScript · Jenkins CI</td>
   </tr>
   <tr>
     <td align="center"><a href="https://www.att.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/atandt/55B8FF"><img src="https://cdn.simpleicons.org/atandt/0074A8" width="28" height="28" alt="AT&amp;T"></picture></a></td>
