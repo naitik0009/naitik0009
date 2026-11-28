@@ -3,7 +3,7 @@
 **SDET at [Zebra Technologies](https://www.zebra.com)** and **open-source contributor**.
 
 - 🧪 At Zebra I build and maintain automated test suites with **Playwright**, **Java**, **TypeScript** and **JavaScript**, covering both UI and **REST APIs**, running in **Jenkins** CI, to make sure features are reliable before they ship.
-- 📡 Previously: **RAN Engineer Intern at AT&T** (2025).
+- 📡 Previously: **RAN Engineer Intern at AT&T** (2025). I supported **5G NR and LTE** network operations, troubleshot network issues with **Ericsson OSS** and **Moshell**, and helped optimize **Linux** systems with **Bash** and **Python** scripting.
 - 🌍 In my spare time I contribute fixes to open-source projects (Swift, TypeScript, Python, Kotlin), and I'm now focusing on **Swift** for iOS and macOS.
 - 🌱 Currently going deep on **Swift and iOS development**, with a focus on testing (XCTest, XCUITest).
 - 📫 Connect with me on **[LinkedIn](https://www.linkedin.com/in/kumar-rauniyar-naitik)**
