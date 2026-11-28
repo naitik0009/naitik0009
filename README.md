@@ -5,7 +5,7 @@
 <table>
   <tr>
     <td align="center"><a href="https://www.zebra.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/zebratechnologies/ffffff"><img src="https://cdn.simpleicons.org/zebratechnologies/000000" width="56" height="56" alt="Zebra Technologies"></picture></a></td>
-    <td><strong>SDET · Zebra Technologies</strong> · Current<br>UI &amp; REST API test automation with Playwright, Java, TypeScript and JavaScript · Jenkins CI</td>
+    <td><strong>SDET · Zebra Technologies</strong> · Current<br>UI &amp; REST API test automation with Playwright, Python, Java, TypeScript and JavaScript · Jenkins CI</td>
   </tr>
   <tr>
     <td align="center"><a href="https://www.att.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/atandt/55B8FF"><img src="https://cdn.simpleicons.org/atandt/0074A8" width="28" height="28" alt="AT&amp;T"></picture></a></td>
@@ -13,7 +13,7 @@
   </tr>
   <tr>
     <td align="center"><a href="#-open-source-contributions"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff"><img src="https://cdn.simpleicons.org/github/000000" width="28" height="28" alt="GitHub"></picture></a></td>
-    <td><strong>Open-source contributor</strong> · fixes in Swift, TypeScript, Python and Kotlin (see below)</td>
+    <td><strong>Open-source contributor</strong> · fixes in Python, Swift, TypeScript and Kotlin (see below)</td>
   </tr>
   <tr>
     <td align="center"><img src="https://cdn.simpleicons.org/swift/F05138" width="28" height="28" alt="Swift"></td>
@@ -56,6 +56,7 @@
 ![REST API](https://img.shields.io/badge/REST%20API-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white)
 
 **Languages:**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
