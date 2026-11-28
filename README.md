@@ -1,9 +1,9 @@
 # Hi, I'm Naitik 👋
 
-**SDET at [Zebra Technologies](https://www.zebra.com)** and **open-source contributor**.
+**SDET at** <a href="https://www.zebra.com"><img src="https://img.shields.io/badge/Zebra_Technologies-000000?style=flat&logo=zebratechnologies&logoColor=white" alt="Zebra Technologies" align="center"/></a> and **open-source contributor**.
 
 - 🧪 At Zebra I build and maintain automated test suites with **Playwright**, **Java**, **TypeScript** and **JavaScript**, covering both UI and **REST APIs**, running in **Jenkins** CI, to make sure features are reliable before they ship.
-- 📡 Previously: **RAN Engineer Intern at AT&T** (2025), working on 5G and LTE networks.
+- 📡 Previously: **RAN Engineer Intern at** <a href="https://www.att.com"><img src="https://img.shields.io/badge/AT%26T-009FDB?style=flat&logo=atandt&logoColor=white" alt="AT&T" align="center"/></a> (2025), working on 5G and LTE networks.
 - 🌍 In my spare time I contribute fixes to open-source projects (Swift, TypeScript, Python, Kotlin), and I'm now focusing on **Swift** for iOS and macOS.
 - 🌱 Currently going deep on **Swift and iOS development**, with a focus on testing (XCTest, XCUITest).
 - 📫 Connect with me on **[LinkedIn](https://www.linkedin.com/in/kumar-rauniyar-naitik)**
