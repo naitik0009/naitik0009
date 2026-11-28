@@ -1,12 +1,29 @@
 # Hi, I'm Naitik 👋
 
-**SDET at** <a href="https://www.zebra.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/zebratechnologies/white"><img src="https://cdn.simpleicons.org/zebratechnologies/black" height="18" align="center" alt="Zebra Technologies logo"></picture></a> **Zebra Technologies** and **open-source contributor**.
+**SDET and open-source contributor**
 
-- 🧪 At Zebra I build and maintain automated test suites with **Playwright**, **Java**, **TypeScript** and **JavaScript**, covering both UI and **REST APIs**, running in **Jenkins** CI, to make sure features are reliable before they ship.
-- 📡 Previously: **RAN Engineer Intern at** <a href="https://www.att.com"><img src="https://cdn.simpleicons.org/atandt/009FDB" height="18" align="center" alt="AT&T logo"></a> **AT&T** (2025), working on 5G and LTE networks.
-- 🌍 In my spare time I contribute fixes to open-source projects (Swift, TypeScript, Python, Kotlin), and I'm now focusing on **Swift** for iOS and macOS.
-- 🌱 Currently going deep on **Swift and iOS development**, with a focus on testing (XCTest, XCUITest).
-- 📫 Connect with me on **[LinkedIn](https://www.linkedin.com/in/kumar-rauniyar-naitik)**
+<table>
+  <tr>
+    <td align="center"><a href="https://www.zebra.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/zebratechnologies/ffffff"><img src="https://cdn.simpleicons.org/zebratechnologies/000000" width="56" height="56" alt="Zebra Technologies"></picture></a></td>
+    <td><strong>SDET · Zebra Technologies</strong> · Current<br>UI &amp; REST API test automation with Playwright, Java, TypeScript and JavaScript · Jenkins CI</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://www.att.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/atandt/55B8FF"><img src="https://cdn.simpleicons.org/atandt/0074A8" width="28" height="28" alt="AT&amp;T"></picture></a></td>
+    <td>Previously: <strong>RAN Engineer Intern · AT&amp;T</strong> · 2025 · 5G &amp; LTE</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="#-open-source-contributions"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff"><img src="https://cdn.simpleicons.org/github/000000" width="28" height="28" alt="GitHub"></picture></a></td>
+    <td><strong>Open-source contributor</strong> · fixes in Swift, TypeScript, Python and Kotlin (see below)</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/swift/F05138" width="28" height="28" alt="Swift"></td>
+    <td>Currently going deep on <strong>Swift &amp; iOS development</strong>, with a focus on testing (XCTest, XCUITest)</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://www.linkedin.com/in/kumar-rauniyar-naitik"><img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" width="28" height="28" alt="LinkedIn"></a></td>
+    <td>Connect with me on <a href="https://www.linkedin.com/in/kumar-rauniyar-naitik"><strong>LinkedIn</strong></a></td>
+  </tr>
+</table>
 
 ---
 
