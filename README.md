@@ -1,51 +1,51 @@
 # Hi, I'm Naitik 👋
 
-**Full-stack developer** building production-style web applications with **React + TypeScript** on the front end and **Java + Spring Boot** on the back end.
+**SDET at [Zebra Technologies](https://www.zebra.com)** and **open-source contributor**.
 
-- 🛠️ I like turning hard problems — real-time sync, financial correctness, concurrency under load — into clean, tested, shippable software.
-- 🌱 Currently going deep on full-stack architecture, system design, and DevOps (CI/CD, Docker).
-- 💞️ Open to collaborating on **e-commerce** and other full-stack projects.
-- 📫 Reach me on Instagram: **[@naitik_rauniiyar](https://instagram.com/naitik_rauniiyar)**
-
----
-
-## 🚀 Featured Projects
-
-Each project is full-stack (Spring Boot + React/TS), tested, CI-verified, Dockerized, and documented.
-
-### 🏦 [NovaBank](https://github.com/naitik0009/novabank) — Digital Banking Platform
-A retail banking app built on a **true double-entry ledger** with **ACID-safe, idempotent money transfers**. Financial integrity is enforced by a "conservation of money" test, and a 20-thread concurrency test proves zero double-spend or balance corruption. Stateless JWT auth, role-based access, and an immutable audit log.
-<br/>`Java 21` · `Spring Boot 3` · `PostgreSQL` · `JWT` · `React` · `TypeScript` · `Docker`
-
-### 🗂️ [TaskFlow](https://github.com/naitik0009/taskflow) — Real-Time Collaborative Kanban
-A Trello-style board with **live multi-user collaboration over WebSocket/STOMP** — collaborators see card moves and edits instantly, no refresh. Features a fractional-position ordering algorithm for drag-and-drop and **role-based access control** (Owner/Member/Viewer) enforced on every endpoint and the WebSocket handshake.
-<br/>`Java 21` · `Spring Boot 3` · `WebSocket/STOMP` · `PostgreSQL` · `React` · `TypeScript`
-
-### 🎟️ [TicketHub](https://github.com/naitik0009/tickethub) — Concurrency-Safe Ticketing & Payments
-An event ticketing platform engineered to **never oversell under load** — atomic conditional inventory updates + optimistic locking, proven by a 50-thread race test. Adds **idempotent payments**, TTL-based seat holds with a scheduled sweeper, and Redis-backed rate limiting with graceful in-memory fallbacks.
-<br/>`Java 21` · `Spring Boot 3` · `PostgreSQL` · `Redis` · `Stripe` · `React` · `TypeScript`
+- 🧪 At Zebra I build and maintain automated test suites with **Playwright**, **Java**, **TypeScript** and **JavaScript**, covering both UI and **REST APIs**, running in **Jenkins** CI, to make sure features are reliable before they ship.
+- 📡 Previously: **RAN Engineer Intern at AT&T** (2025).
+- 🌍 In my spare time I contribute fixes to open-source projects (Swift, TypeScript, Python, Kotlin), and I'm now focusing on **Swift** for iOS and macOS.
+- 🌱 Currently going deep on **Swift and iOS development**, with a focus on testing (XCTest, XCUITest).
+- 📫 Connect with me on **[LinkedIn](https://www.linkedin.com/in/kumar-rauniyar-naitik)**
 
 ---
 
-## 🧰 Tech Stack
+## 🌍 Open-Source Contributions
 
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+### 📰 [NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) — RSS reader for macOS and iOS · `Swift`
+- [#5588](https://github.com/Ranchero-Software/NetNewsWire/pull/5588) — Fix feed dates that were parsed as January 1970, which made new articles show up as old and already read. *(in review)*
+
+### 🎬 [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) — Open-source agentic video production system · `Python`
+- [#832](https://github.com/OpenMontageInc/OpenMontage/pull/832) — Restrict backlot requests to local hostnames. *(merged ✅)*
+- [#844](https://github.com/OpenMontageInc/OpenMontage/pull/844) — Accept a warm npx cache when the npm registry is slow. *(merged ✅)*
+
+### 🛰️ [Hoppscotch](https://github.com/hoppscotch/hoppscotch) — Open-source API development ecosystem · `TypeScript`
+- [#6758](https://github.com/hoppscotch/hoppscotch/pull/6758) — Destroy the environment input editor on unmount to prevent a memory leak. *(in review)*
+
+### ⚡ [Vite](https://github.com/vitejs/vite) — Next-generation frontend tooling · `TypeScript`
+- [#23884](https://github.com/vitejs/vite/pull/23884) — Document the `server.preTransformRequests` option. *(in review)*
+
+### 💳 [Catima](https://github.com/CatimaLoyalty/Android) — Loyalty card and ticket manager for Android · `Kotlin/Java`
+- [#3447](https://github.com/CatimaLoyalty/Android/pull/3447) — Accept native Arabic and Persian digits in balance inputs. *(in review)*
+
+---
+
+## 🧰 Tools I Work With
+
+**Testing & CI:**
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white)
 
----
+**Languages:**
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=naitik0009&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naitik0009&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
+**Tools:**
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
